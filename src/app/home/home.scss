@@ -1,0 +1,15 @@
+.grid-wrapper {
+  margin: 1em;
+}
+
+::ng-deep {
+  .igx-grid-th {
+    min-height: 20px !important;
+  }
+  .igx-grid-th__title {
+    line-height: 20px !important;
+  }
+  .igx-grid-th__icons {
+    height: 20px !important;
+  }
+}
